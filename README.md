@@ -1,110 +1,64 @@
-<div dir="rtl" align="right">
+<h1 align="center">🧩 problem-solving</h1>
 
-# 🎮 رحلة حل المسائل
+<p align="center"><sub>مسألة كل يوم. المستوى بيطلع، الستريك بيولّع، واللوحة بتنوّر ✨</sub></p>
 
-**مسألة واحدة كل يوم. المستوى بيطلع، الستريك بيكبر، والشاشة بتنوّر.** ✨
+<div align="center" dir="rtl">
+
+![Level](https://img.shields.io/badge/LEVEL%200-Basics-9b59b6?style=for-the-badge)
+![Streak](https://img.shields.io/badge/STREAK-0%20days-ff8c00?style=for-the-badge)
+![Solved](https://img.shields.io/badge/SOLVED-0%2F25-2f81f7?style=for-the-badge)
+![Progress](https://img.shields.io/badge/PROGRESS-0%25-2ea44f?style=for-the-badge)
+
+```
+░░░░░░░░░░░░░░░░░░░░░░░░░   0%   ·   0 من 25
+```
+
+**الستريك:** ▫️▫️▫️▫️▫️▫️▫️ `0 أيام`
 
 </div>
 
-<div align="center">
-
-![Level](https://img.shields.io/badge/Level-0%20Basics-yellow?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-0%20days-orange?style=for-the-badge)
-![Solved](https://img.shields.io/badge/Solved-0%20%2F%2025-blue?style=for-the-badge)
-![Progress](https://img.shields.io/badge/Progress-0%25-red?style=for-the-badge)
-
-```
-░░░░░░░░░░░░░░░░░░░░  0%  ·  0 / 25 مسألة
-```
-
-</div>
+---
 
 <div dir="rtl" align="right">
 
-## 🔥 المهمة المفتوحة دلوقتي
-
-| | |
-|:--|:--|
-| **المسألة** | **FizzBuzz** — اطبع 1 لـ 100 بـ Fizz و Buzz |
-| **المستوى** | 0 — الأساسيات (متغيرات، شروط، لوبات) |
-| **الملف** | [`level-0-basics/task.dart`](level-0-basics/task.dart) |
-| **القالب** | [`level-0-basics/template.dart`](level-0-basics/template.dart) |
-| **التشغيل** | `dart run level-0-basics/task.dart` |
-| **مسموح** | لوب + `if` + `%` بس. ممنوع Lists وممنوع Functions |
-
-> ابدأ من `task.dart` (فيه الشرح والـ TODO)، أو انسخ `template.dart` لملف باسمك وابدأ من الصفر.
+> [!TIP]
+> ### 🎯 مهمتك دلوقتي: FizzBuzz
+> اطبع الأرقام من 1 لـ 100. اللي يقبل القسمة على 3 اكتب `Fizz`، وعلى 5 اكتب `Buzz`، والاتنين مع بعض `FizzBuzz`.
+>
+> **الملف:** [`level-0-basics/task.dart`](level-0-basics/task.dart) · **شغّله:** `dart run level-0-basics/task.dart`
 
 ## 🗺️ خريطة المستويات
 
-| المستوى | المهارة | المسائل | الحالة |
-|:--:|:--|:--:|:--:|
-| **0** | الأساسيات: متغيرات، شروط، لوبات | `0 / 5` | 🟡 شغال عليه |
-| **1** | الدوال (Functions) | `0 / 5` | 🔒 مقفول |
-| **2** | القوائم (Lists) | `0 / 5` | 🔒 مقفول |
-| **3** | الـ Maps والكلاسات | `0 / 5` | 🔒 مقفول |
-| **4** | برامج صغيرة | `0 / 5` | 🔒 مقفول |
+| المستوى | الحالة | المسائل الخمسة |
+|:--|:--:|:--|
+| ![0](https://img.shields.io/badge/LEVEL%200-Basics-22c55e?style=for-the-badge) | 🟢 **جاري** | ☐ FizzBuzz<br>☐ مجموع 1..100<br>☐ رقم أولي؟<br>☐ جدول الضرب<br>☐ اعكس الرقم |
+| ![1](https://img.shields.io/badge/LEVEL%201-Functions-4b5563?style=for-the-badge) | 🔒 مقفول | ☐ isEven / max3<br>☐ Factorial<br>☐ Power<br>☐ عدّ الحروف<br>☐ تقرير درجات |
+| ![2](https://img.shields.io/badge/LEVEL%202-Lists-4b5563?style=for-the-badge) | 🔒 مقفول | ☐ أكبر وأصغر<br>☐ المتوسط<br>☐ شيل المكرر<br>☐ اعكس القائمة<br>☐ دوّر على عنصر |
+| ![3](https://img.shields.io/badge/LEVEL%203-Maps%20%26%20Classes-4b5563?style=for-the-badge) | 🔒 مقفول | ☐ عدّ الكلمات<br>☐ دفتر تليفونات<br>☐ class Student<br>☐ class BankAccount<br>☐ class Book |
+| ![4](https://img.shields.io/badge/LEVEL%204-Programs-4b5563?style=for-the-badge) | 🔒 مقفول | ☐ آلة حاسبة<br>☐ To-Do List<br>☐ خمّن الرقم<br>☐ مدير مصاريف<br>☐ تقرير طلبة |
 
-## ✅ المسائل
+## ⚡ كل يوم في 3 أوامر
 
-### 🟡 Level 0 — الأساسيات · `0/5`
+```bash
+# 1) شغّل مهمة النهاردة
+dart run level-0-basics/task.dart
 
-- [ ] **01 · FizzBuzz** — 1 لـ 100، مضاعفات 3 = Fizz، 5 = Buzz، الاتنين = FizzBuzz ← **دي مهمتك دلوقتي**
-- [ ] **02 · مجموع 1..100** — اجمع من 1 لـ 100 بلوب واطبع الناتج
-- [ ] **03 · هل الرقم أولي؟** — خد رقم واطبع أولي / مش أولي
-- [ ] **04 · جدول الضرب** — جدول ضرب رقم من 1 لـ 10 (لوب جوه لوب)
-- [ ] **05 · اعكس الرقم** — 12345 تطلع 54321 بـ `%` و `~/`
+# 2) سجّل الحل
+git add . && git commit -m "solve: level-0-01 fizzbuzz"
 
-### 🔒 Level 1 — الدوال · `0/5`
+# 3) ارفعه
+git push
+```
 
-- [ ] **01 · أول دوال** — `isEven` و `max3` و `grade`
-- [ ] **02 · Factorial** — دالة بترجع مضروب رقم
-- [ ] **03 · Power** — دالة بترفع رقم لأس بدون `*` جاهزة
-- [ ] **04 · عدّ الحروف المتحركة** — دالة تعدّ a e i o u في كلمة
-- [ ] **05 · تقرير درجات** — دالة تحوّل الدرجة لحرف وتطبع تقرير
+## ✅ لما تحل مسألة
 
-### 🔒 Level 2 — القوائم · `0/5`
+- بدّل ☐ جنب اسم المسألة في الجدول بـ ✅
+- زوّد `SOLVED` و `PROGRESS` فوق، ولوّن مربع في البار (`░` → `▓`)
+- ولّع شمعة ستريك 🔥
+- زوّد سطر في [`solved-log.md`](solved-log.md)
+- خلّصت المستوى؟ بدّل حالته لـ ✅ وافتح اللي بعده
 
-- [ ] **01 · أكبر وأصغر** — في `List<int>` بدون `reduce`
-- [ ] **02 · المتوسط** — مجموع ÷ عدد
-- [ ] **03 · شيل المكرر** — من غير `toSet`
-- [ ] **04 · اعكس القائمة** — من غير `reversed`
-- [ ] **05 · دوّر على عنصر** — ترجع مكانه أو `-1`
-
-### 🔒 Level 3 — Maps والكلاسات · `0/5`
-
-- [ ] **01 · عدّ الكلمات** — `Map<String, int>` على نص
-- [ ] **02 · دفتر تليفونات** — إضافة / بحث / حذف
-- [ ] **03 · class Student** — درجات + معدل
-- [ ] **04 · class BankAccount** — إيداع وسحب مع تحقق
-- [ ] **05 · class Book + مكتبة** — `List<Book>` وبحث بالعنوان
-
-### 🔒 Level 4 — برامج صغيرة · `0/5`
-
-- [ ] **01 · آلة حاسبة** — `while` + `switch`
-- [ ] **02 · To-Do List** — إضافة / عرض / تم / حذف
-- [ ] **03 · خمّن الرقم** — لعبة بـ `Random` وعدّ محاولات
-- [ ] **04 · مدير مصاريف** — تصنيفات + إجمالي + تقرير
-- [ ] **05 · تقرير طلبة** — من نص لدرجات، متوسط وأعلى واطي
-
-## 🏅 الأوسمة
-
-| الوسام | شرطه | الحالة |
-|:--|:--|:--:|
-| 🥇 أول مسألة | مسألة واحدة خلصت | 🔒 |
-| 🔥 ستريك 3 أيام | 3 أيام ورا بعض | 🔒 |
-| ⚡ 10 مسائل | 10 مسائل | 🔒 |
-| 🧠 خلّصت Level 0 | 5/5 في المستوى 0 | 🔒 |
-| 🚀 25 مسألة | كل المسائل | 🔒 |
-
-## 🔧 إزاي تنوّر اللوحة بعد كل مسألة
-
-1. علّم الشيك بوكس بتاع المسألة ✅
-2. زوّد سطر في [`solved-log.md`](solved-log.md) بتاريخ النهاردة
-3. غيّر أرقام الـ badges فوق (`Solved` و `Progress` و `Streak`) وبطّل الـ progress bar حاجة
-4. غيّر حالة المستوى في الجدول لو خلصته، وافتح المهمة اللي بعده في قسم «المهمة المفتوحة»
-5. commit برسالة زي: `solve: level-0-01 fizzbuzz`
-
-## 📜 قواعد اللعبة
+## 📜 القواعد
 
 ممنوع AI. ساعة كاملة لوحدك قبل أي تلميح، والتلميح مش حل.
 التفاصيل في [`CONTRIBUTING.md`](CONTRIBUTING.md).

@@ -2,30 +2,28 @@
 
 <p align="center"><sub>مسألة كل يوم. المستوى بيطلع، الستريك بيولّع، واللوحة بتنوّر ✨</sub></p>
 
-<div align="center" dir="rtl">
+<div align="center">
 
-![Level](https://img.shields.io/badge/LEVEL%200-Basics-9b59b6?style=for-the-badge)
-![Streak](https://img.shields.io/badge/STREAK-0%20days-ff8c00?style=for-the-badge)
-![Solved](https://img.shields.io/badge/SOLVED-0%2F25-2f81f7?style=for-the-badge)
 ![Progress](https://img.shields.io/badge/PROGRESS-0%25-2ea44f?style=for-the-badge)
+![Solved](https://img.shields.io/badge/SOLVED-0%2F25-2f81f7?style=for-the-badge)
+![Streak](https://img.shields.io/badge/STREAK-0%20days-ff8c00?style=for-the-badge)
+![Level](https://img.shields.io/badge/LEVEL%200-Basics-9b59b6?style=for-the-badge)
 
 ```
 ░░░░░░░░░░░░░░░░░░░░░░░░░   0%   ·   0 من 25
 ```
 
-**الستريك:** ▫️▫️▫️▫️▫️▫️▫️ `0 أيام`
+**الستريك:** ▪️▪️▪️▪️▪️▪️▪️ **0 أيام**
 
 </div>
-
----
-
-<div dir="rtl" align="right">
 
 > [!TIP]
 > ### 🎯 مهمتك دلوقتي: FizzBuzz
 > اطبع الأرقام من 1 لـ 100. اللي يقبل القسمة على 3 اكتب `Fizz`، وعلى 5 اكتب `Buzz`، والاتنين مع بعض `FizzBuzz`.
 >
 > **الملف:** [`level-0-basics/task.dart`](level-0-basics/task.dart) · **شغّله:** `dart run level-0-basics/task.dart`
+
+<div dir="rtl" align="right">
 
 ## 🗺️ خريطة المستويات
 
@@ -56,7 +54,7 @@ git push
 - زوّد `SOLVED` و `PROGRESS` فوق، ولوّن مربع في البار (`░` → `▓`)
 - ولّع شمعة ستريك 🔥
 - زوّد سطر في [`solved-log.md`](solved-log.md)
-- خلّصت المستوى؟ بدّل حالته لـ ✅ وافتح اللي بعده
+- خلّصت المستوى؟ بدّل حالته لـ 🟢 خلص وافتح اللي بعده
 
 ## 📜 القواعد
 

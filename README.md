@@ -9,9 +9,7 @@
 ![Streak](https://img.shields.io/badge/STREAK-0%20days-ff8c00?style=for-the-badge)
 ![Level](https://img.shields.io/badge/LEVEL%200-Basics-9b59b6?style=for-the-badge)
 
-```
-░░░░░░░░░░░░░░░░░░░░░░░░░   0%   ·   0 من 25
-```
+⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  **0%**  ·  **0 من 25**
 
 **الستريك:** ▪️▪️▪️▪️▪️▪️▪️ **0 أيام**
 
@@ -51,7 +49,7 @@ git push
 ## ✅ لما تحل مسألة
 
 - بدّل ☐ جنب اسم المسألة في الجدول بـ ✅
-- زوّد `SOLVED` و `PROGRESS` فوق، ولوّن مربع في البار (`░` → `▓`)
+- زوّد `SOLVED` و `PROGRESS` فوق، ولوّن مربع في البار (`⬜` → `🟩`)
 - ولّع شمعة ستريك 🔥
 - زوّد سطر في [`solved-log.md`](solved-log.md)
 - خلّصت المستوى؟ بدّل حالته لـ 🟢 خلص وافتح اللي بعده
